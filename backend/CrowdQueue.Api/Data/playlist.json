@@ -1,0 +1,61 @@
+{
+  "Tracks": [
+    {
+      "Id": "seed-0001",
+      "Title": "Сансара",
+      "Artist": "Баста",
+      "AddedBy": "Вика",
+      "CreatedAtUtc": "2026-06-15T18:00:00Z",
+      "Votes": {
+        "Вика": 1,
+        "Лиза": 1,
+        "Саша": 1,
+        "Женя": -1,
+        "Егор": -1
+      },
+      "Score": 1
+    },
+    {
+      "Id": "seed-0002",
+      "Title": "Ты одна такая",
+      "Artist": "Дмитрий Маликов",
+      "AddedBy": "Лиза",
+      "CreatedAtUtc": "2026-06-15T18:05:00Z",
+      "Votes": {
+        "Лиза": 1,
+        "Женя": -1
+      },
+      "Score": 0
+    },
+    {
+      "Id": "seed-0003",
+      "Title": "Never Let Me Down Again",
+      "Artist": "Depeche Mode",
+      "AddedBy": "Саша",
+      "CreatedAtUtc": "2026-06-15T18:10:00Z",
+      "Votes": {
+        "Женя": 1
+      },
+      "Score": 1
+    },
+    {
+      "Id": "seed-0004",
+      "Title": "Sonne",
+      "Artist": "Rammstein",
+      "AddedBy": "Юра",
+      "CreatedAtUtc": "2026-06-15T18:15:00Z",
+      "Votes": {
+        "Лиза": -1
+      },
+      "Score": -1
+    }
+  ],
+  "Participants": [
+    "Вика",
+    "Лиза",
+    "Юра",
+    "Саша",
+    "Женя",
+    "Егор"
+  ]
+}

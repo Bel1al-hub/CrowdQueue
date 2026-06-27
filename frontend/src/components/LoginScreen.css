@@ -1,0 +1,121 @@
+.login-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.login-screen__card {
+  width: 100%;
+  max-width: 420px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 36px 32px;
+  box-shadow: var(--shadow-card);
+  animation: login-card-enter 360ms ease both;
+}
+
+@keyframes login-card-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.login-screen__eyebrow {
+  margin: 0 0 4px;
+  color: var(--color-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.login-screen__title {
+  margin: 0 0 14px;
+  font-family: var(--font-display);
+  font-size: 2.8rem;
+  letter-spacing: 0.03em;
+  line-height: 1;
+}
+
+.login-screen__subtitle {
+  margin: 0 0 26px;
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.login-screen__form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.login-screen__label {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+}
+
+.login-screen__input {
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  color: var(--color-text);
+  font-size: 1rem;
+  transition: border-color var(--transition-fast);
+}
+
+.login-screen__input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.login-screen__input:focus-visible {
+  outline: none;
+  border-color: var(--color-accent);
+}
+
+.login-screen__error {
+  margin: 2px 0 0;
+  color: var(--color-down);
+  font-size: 0.85rem;
+}
+
+.login-screen__submit {
+  margin-top: 10px;
+  background: var(--color-accent);
+  color: #1d1108;
+  font-weight: 700;
+  border: none;
+  border-radius: var(--radius-md);
+  padding: 13px 16px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform var(--transition-fast), filter var(--transition-fast);
+}
+
+.login-screen__submit:hover:not(:disabled) {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+.login-screen__submit:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.login-screen__submit:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.login-screen__submit:focus-visible {
+  outline: 2px solid var(--color-text);
+  outline-offset: 2px;
+}

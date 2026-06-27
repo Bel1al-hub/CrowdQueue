@@ -1,0 +1,87 @@
+:root {
+  --color-bg: #15121c;
+  --color-surface: #1e1a26;
+  --color-surface-raised: #271f33;
+  --color-border: rgba(244, 241, 237, 0.09);
+
+  --color-text: #f4f1ed;
+  --color-text-muted: #948c9e;
+
+  --color-accent: #ff6b35;
+  --color-accent-soft: rgba(255, 107, 53, 0.16);
+
+  --color-up: #5fd3a3;
+  --color-up-soft: rgba(95, 211, 163, 0.16);
+
+  --color-down: #ff5c7a;
+  --color-down-soft: rgba(255, 92, 122, 0.16);
+
+  --font-display: 'Bebas Neue', 'Arial Narrow', sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  --shadow-card: 0 16px 36px rgba(0, 0, 0, 0.35);
+
+  --transition-fast: 150ms ease;
+  --transition-medium: 250ms ease;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #1d1828 0%, var(--color-bg) 62%);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+ul,
+ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+}
+
+input {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>CrowdQueue.Api</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Файл-хранилище копируется в выходную папку, чтобы при первом запуске
+         в плейлисте уже были демонстрационные (вымышленные) треки. -->
+    <None Include="Data\playlist.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
